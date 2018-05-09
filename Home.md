@@ -14,6 +14,8 @@ _* add environmentName to both environment files_
 _* Add serviceToUse to both environment files_
 * _Edit app.module providers section and new function and wala_
 
+Now NG Serve --prod will use the prod service. !!
+
 
 Note the ng **build** --environment dev will load the environment file based on the config of angular.json file
               "fileReplacements": [
