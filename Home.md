@@ -8,7 +8,7 @@ Steps i took to create this, in order
 * _ng new AngularServiceBasedOnEnviorment_
 * _npm build_
 * _ng g i data-service\i-data-interface (see code)_*
-* _ng g m data-service\prod-data-service (see code)--flat_
-* _ng g m data-service\dev-data-service (see code)--flat_
+* _ng g m data-service\prod-data-service --flat (see code)_
+* _ng g m data-service\dev-data-service --flat (see code)_
 
 
