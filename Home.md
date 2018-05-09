@@ -10,6 +10,9 @@ _* add environmentName to both environment files_
 * _ng g i data-service\i-data-interface (see code)_*
 * _ng g m data-service\prod-data-service --flat (see code)_
 * _ng g m data-service\dev-data-service --flat (see code)_
+* _ng g m data-service\abstract-data-service --flat (see code)_
+_* Add serviceToUse to both environment files_
+* _Edit app.module providers section and new function and wala_
 
 
 Note the ng **build** --environment dev will load the environment file based on the config of angular.json file
